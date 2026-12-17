@@ -4,11 +4,11 @@ layout: homepage
 
 ## About Me
 
-Hi! I am currently pursuing a master's degree in the [FASTLab](https://zju-fast-lab.github.io/people/) (Fire Group) at the College of Control Science and Engineering, Zhejiang University, under the supervision of [Yanjun Cao](https://scholar.google.com/citations?user=Q44CBbgAAAAJ&hl=zh-CN) and [Chao Xu](https://scholar.google.com/citations?user=IOCO-YQAAAAJ&hl=zh-CN).
+Hi! I am currently a third-year PhD student in the [FASTLab](https://zju-fast-lab.github.io/people/) (Fire Group) at the College of Control Science and Engineering, Zhejiang University, under the supervision of [Yanjun Cao](https://scholar.google.com/citations?user=Q44CBbgAAAAJ&hl=zh-CN) and [Chao Xu](https://scholar.google.com/citations?user=IOCO-YQAAAAJ&hl=zh-CN).
 
 Previously, I obtained a bachelor's degree in Automation from Shandong University with the honor of Excellent graduation thesis (top 2%). 
 
-<p class="phd-call">I'm looking for a potential PhD position in Fall 2027. Please contact me if you see a potential fit!</p>
+<!-- <p class="phd-call">I'm looking for a potential PhD position in Fall 2027. Please contact me if you see a potential fit!</p> -->
 
 <style>
   .phd-call {
@@ -55,8 +55,8 @@ My research focuses on robotic perception, including ego-state estimation for in
 - **Multi-Robot Systems:** relative state estimation, distributed optimization, air-ground cooperation -->
 
 ## News
+- **[Dec. 2026]** CREPES-X is accepted by IEEE T-RO 🎉
 - **[Sep. 2026]** Our paper about neural streaming multi-robot relative localization is submitted to ICRA 2027.
-- **[Oct. 2026]** CREPES-X is conditionally accepted by IEEE TRO.
 - **[Feb. 2026]** Our paper about continuous-time multi-robot direct relative localization is submitted to IEEE TRO.
 - **[Oct. 2025]** Our demonstration about air-ground cooperation is accpeted by IROS 2025 EXPO.
 - **[Jul. 2025]** Our paper about learning-based relative localization is accpeted by IROS 2025.

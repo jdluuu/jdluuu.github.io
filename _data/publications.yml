@@ -47,10 +47,10 @@ main:
 
   - title: "Hierarchical Cooperative Relative Localization via Closed-Form Solutions and Relative Kinematics"
     authors: Zhehan Li, <strong>Jiadong Lu</strong>, Zheng Wang, Zhiren Xun, Chao Xu, Fei Gao, and Yanjun Cao
-    conference_short: Arxiv
-    conference: Submitted to IEEE Transactions on Robotics <strong>(T-RO)</strong>, 2025.
+    conference_short: T-RO
+    conference:  IEEE Transactions on Robotics <strong>(T-RO)</strong>, 2026.
     image: ./assets/img/crepes-x.webp
-    notes: Conditionally Accepted
+    # notes:  
     pdf: https://arxiv.org/abs/2512.24688
     code: https://github.com/FAST-FIRE/CREPES-X
     details:
